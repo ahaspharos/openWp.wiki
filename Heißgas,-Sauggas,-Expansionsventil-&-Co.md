@@ -2,6 +2,7 @@ Aus Daikin Service Manual:
 
 <img alt="image" src="https://github.com/user-attachments/assets/b776a757-ff77-4d2e-b7e7-fe14e835f720" />
 Fritz dazu: 
+
 ```
 Ja genau. Das ist das, was ich neulich bei den komisch hohen SGÜ/HGÜ bei Verdichter 42Hz vermutet hatte: einen sprunghaften Anstieg der ZielHGÜ von 7K auf 14K bei Hub>39K.
 ```
