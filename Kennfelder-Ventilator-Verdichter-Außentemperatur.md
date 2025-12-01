@@ -23,10 +23,10 @@
 
 # L7
 ## FM0
-| Verdichter Hz  |      |      |                 |
-| ---            | ---  |  --- | ---             |
-| 19             |      |      |                 |
-|                | 3°C  |      | Außentemperatur |
+| Verdichter Hz  |       |      |      |                 |
+| ---            | ---   |      |  --- | ---             |
+| 19             | 570   |      |      |                 |
+|                | -3°C  | 3°C  |      | Außentemperatur |
 ## FM1
 | Verdichter Hz  |      |      |                 |
 | ---            | ---  |  --- | ---             |
