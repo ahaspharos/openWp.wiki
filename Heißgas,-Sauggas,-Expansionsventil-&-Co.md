@@ -1,6 +1,7 @@
 Aus Daikin Service Manual:
 
 <img alt="image" src="https://github.com/user-attachments/assets/b776a757-ff77-4d2e-b7e7-fe14e835f720" />
+Fritz dazu: Ja genau. Das ist das, was ich neulich bei den komisch hohen SGÜ/HGÜ bei Verdichter 42Hz vermutet hatte: einen sprunghaften Anstieg der ZielHGÜ von 7K auf 14K bei Hub>39K.
 
 
 ## Heißgas
@@ -12,3 +13,11 @@ Aus Daikin Service Manual:
 
 ### SGÜ - Sauggasüberhitzung
 
+## Expansionsventil
+
+Fritz
+Normalerweise öffnet das Expansionsventil nach dem Abtauen um genau +30 Halbschritte. Das reicht, um etwa 10Hz mehr Verdichter als vor der Abtauung dipfrei zu bedienen. Mit dem "Bagbaghack" öffnet das Expansionsventil nach dem Abtauen auf eine feste Postition (ca. 245), so wie nach einem regulären Verdichterstart. Das können dann schon ca. +140 Halbschritte sein.
+
+Für mich gibt es 2 Gründe die dagegen sprechen:
+
+Wenn man nicht mit einer hohen Verdichterfrequenz nach dem Abtauen wieder anfährt, gibt es keine Dips und der Kältekreis ist wieder sehr nahe am optimalen Arbeitspunkt. Mit dem Hack dauert es wieder Stunden bis dieser Punkt endlich erreicht ist. Etwas schlechtere Effizienz ist die Folge. Insofern regelt das Expansionsventil nicht wirklich schneller sondern nur mehr.
