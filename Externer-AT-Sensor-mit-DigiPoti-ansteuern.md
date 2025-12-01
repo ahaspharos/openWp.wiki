@@ -38,6 +38,13 @@ Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird ku
 
 ```
 
+## Kennfeld Poti Schritt / AT
+
+| Poti (Wiper/Schritt)  |  Außentemperatur |
+| ---                   | ---              |
+| 34                    |   -3             |
+| 63                    |   -15             |
+
 
 ## Hardware
 Falsch ist es den digiPoti an 3,3v anzuschließen, er muss an den 5v pin des ESP angeschlossen werden,
