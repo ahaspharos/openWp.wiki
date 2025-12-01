@@ -8,7 +8,7 @@ Die Kurve muss letztendlich nur seitlich verschoben werden.
 
 Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird kurz gewartet und erst nach setzen des Potis die Differenz zur Außentemperatur berechnet und die Kurve per Heishamon verschoben.
 
-```
+```c#
 
     //set at resistance
     try
