@@ -18,6 +18,16 @@ einen sprunghaften Anstieg der ZielHGÜ von 7K auf 14K bei Hub>39K.
 
 ### SGÜ - Sauggasüberhitzung
 
+Fritz:
+
+```
+
+Als Abhilfe dagegen habe ich mir überlegt die max. Stellung von 30 Halbschritten wie folgt auszunutzen:
+TwinBooster: 15kOhm Vertrimmung +30 HS, 90s warten, 6kOhm +30 HS, 90 s warten, Vertrimmung entfernen. Max. -30 Hs
+Im Ergebnis sollten +30+30-30=+30 Halbschritte übrig bleiben, obwohl keine Vertrimmung mehr anliegt.
+
+```
+
 ## Expansionsventil
 
 Fritz
