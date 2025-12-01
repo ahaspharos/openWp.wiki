@@ -44,6 +44,12 @@ Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird ku
 
 | Poti (Wiper/Schritt)  |  Außentemperatur |
 | ---                   | ---              |
+| 20                    |   7              |
+| 21                    |   6              |
+| 22                    |   5              |
+| 23                    |   4              |
+| 25                    |   2              |
+| 29                    |   0              |
 | 34                    |   -3             |
 | 35                    |   -4             |
 | 63                    |   -15            |
