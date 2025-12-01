@@ -40,5 +40,7 @@ Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird ku
 
 
 ## Hardware
-Falsch ist es den digiPoti an 3,3v anzuschließen, er muss an den 5v pin des ESP angeschlossen werden.
+Falsch ist es den digiPoti an 3,3v anzuschließen, er muss an den 5v pin des ESP angeschlossen werden,
+dadie Panasonic ihre NTC Fühler mit 5V beaufschlagt: siehe https://github.com/ahaspharos/openWp/wiki/Pana-Sensoren
+
 <img alt="image" src="https://github.com/user-attachments/assets/9821c69f-4c41-4eae-af8d-709c32662860" />
