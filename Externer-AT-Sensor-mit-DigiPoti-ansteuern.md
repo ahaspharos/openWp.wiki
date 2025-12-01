@@ -1,3 +1,5 @@
+Bezieht sich auf diese Hardware https://github.com/ahaspharos/openWp/wiki/Hardware
+
 ## Regelung
 Der ESP hört auf ein MQTT Topic, über dessen Payload er einen Widerstand am Poti stellt.
 
