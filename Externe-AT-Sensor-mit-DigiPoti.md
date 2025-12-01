@@ -1,2 +1,45 @@
+## Regelung
+Der ESP hört auf ein MQTT Topic, über dessen Payload er einen Widerstand am Poti stellt.
+
+Wenn eine Heizkurve benutzt wird, muss diese entsprechend dem Unterschied der am Poti gestellten Temperatur und der realen Außentemperatur geändert werden.
+Die Kurve muss letztendlich nur seitlich verschoben werden.
+
+Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird kurz gewartet und erst nach setzen des Potis die Differenz zur Außentemperatur berechnet und die Kurve per Heishamon verschoben.
+
+```
+
+    //set at resistance
+    try
+    {
+        await _mqttClientLimit.PublishAsync(new MqttApplicationMessageBuilder().WithTopic("panasonic_heat_pump/setAt")
+                                  .WithPayload(newValue)
+                                  .Build());
+
+    }
+    catch { }
+    //wait some time to get updated outside temp from at sensor
+    Task.Delay(12000).Wait();
+    //outside temp
+    var outsideTempreal = Convert.ToDecimal(_topics["panasonic_heat_pump/outside/temperature"]);
+    //outside temmp heatpump
+    var outsideTempHp = Convert.ToDecimal(_topics["panasonic_heat_pump/main/Outside_Temp"]);
+
+    var shiftDelta = outsideTempHp - outsideTempreal;
+
+    //shift curve by delta
+    try
+    {
+        await _mqttClientLimit.PublishAsync(new MqttApplicationMessageBuilder().WithTopic("panasonic_heat_pump/commands/SetCurves")
+                                  .WithPayload("{\r\n  \"zone1\": {\r\n    \"heat\": {\r\n           \"outside\": {\r\n        \"high\": " + (6 + shiftDelta) + ",\r\n        \"low\": " + (-3 + shiftDelta) + "\r\n      }\r\n    }    \r\n  }\r\n}")
+                                  .Build());
+
+    }
+    catch { }
+});
+
+```
+
+
+## Hardware
 Falsch ist es den digiPoti an 3,3v anzuschließen, er muss an den 5v pin des ESP angeschlossen werden.
 <img alt="image" src="https://github.com/user-attachments/assets/9821c69f-4c41-4eae-af8d-709c32662860" />
