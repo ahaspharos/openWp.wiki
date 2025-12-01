@@ -16,8 +16,8 @@ Fritz dazu: Ja genau. Das ist das, was ich neulich bei den komisch hohen SGÜ/HG
 ## Expansionsventil
 
 Fritz
-Normalerweise öffnet das Expansionsventil nach dem Abtauen um genau +30 Halbschritte. Das reicht, um etwa 10Hz mehr Verdichter als vor der Abtauung dipfrei zu bedienen. Mit dem "Bagbaghack" öffnet das Expansionsventil nach dem Abtauen auf eine feste Postition (ca. 245), so wie nach einem regulären Verdichterstart. Das können dann schon ca. +140 Halbschritte sein.
+```Normalerweise öffnet das Expansionsventil nach dem Abtauen um genau +30 Halbschritte. Das reicht, um etwa 10Hz mehr Verdichter als vor der Abtauung dipfrei zu bedienen. Mit dem "Bagbaghack" öffnet das Expansionsventil nach dem Abtauen auf eine feste Postition (ca. 245), so wie nach einem regulären Verdichterstart. Das können dann schon ca. +140 Halbschritte sein.```
 
-Für mich gibt es 2 Gründe die dagegen sprechen:
+```Für mich gibt es 2 Gründe die dagegen sprechen:```
 
-Wenn man nicht mit einer hohen Verdichterfrequenz nach dem Abtauen wieder anfährt, gibt es keine Dips und der Kältekreis ist wieder sehr nahe am optimalen Arbeitspunkt. Mit dem Hack dauert es wieder Stunden bis dieser Punkt endlich erreicht ist. Etwas schlechtere Effizienz ist die Folge. Insofern regelt das Expansionsventil nicht wirklich schneller sondern nur mehr.
+```Wenn man nicht mit einer hohen Verdichterfrequenz nach dem Abtauen wieder anfährt, gibt es keine Dips und der Kältekreis ist wieder sehr nahe am optimalen Arbeitspunkt. Mit dem Hack dauert es wieder Stunden bis dieser Punkt endlich erreicht ist. Etwas schlechtere Effizienz ist die Folge. Insofern regelt das Expansionsventil nicht wirklich schneller sondern nur mehr.```
