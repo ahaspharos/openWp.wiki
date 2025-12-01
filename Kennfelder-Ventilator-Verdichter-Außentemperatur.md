@@ -1,15 +1,66 @@
+# L5
+## FM0
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM1
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM2
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM3
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
 
 
-L5
+# L7
+## FM0
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM1
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM2
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM3
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             |      |      |                 |
+|                | 3°C  |      | Außentemperatur |
 
-
-L7
-
-L9
-
-19 Hz
-AT 3°C
-FM0 540
-FM1 480
-FM2 520
-FM3 510
+# L9
+## FM0
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             | 540  |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM1
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             | 480| |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM2
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             | 520  |      |                 |
+|                | 3°C  |      | Außentemperatur |
+## FM3
+| Verdichter Hz  |      |      |                 |
+| ---            | ---  |  --- | ---             |
+| 19             | 510  |      |                 |
+|                | 3°C  |      | Außentemperatur |
