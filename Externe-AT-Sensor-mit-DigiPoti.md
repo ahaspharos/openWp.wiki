@@ -35,7 +35,6 @@ Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird ku
 
     }
     catch { }
-});
 
 ```
 
