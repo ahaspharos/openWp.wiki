@@ -11,6 +11,12 @@ einen sprunghaften Anstieg der ZielHGÜ von 7K auf 14K bei Hub>39K.
 
 ## Heißgas
 
+### Sensormanipulation ODU
+#### Dipkiller (Bazooka) 
+6kohm, 90 Sekunden.
+#### perma Trim
+300kohm, dauerhaft.
+
 ### HGÜ - Heißgasüberhitzung
 
 
