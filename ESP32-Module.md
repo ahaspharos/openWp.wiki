@@ -70,6 +70,7 @@ dadie Panasonic ihre NTC Fühler mit 5V beaufschlagt: siehe https://github.com/a
 ## Funktionen
 * mit eigenen Anlegefühlern Verdampfer Eingang/Ausgang messen, und Temperaturabstürze registrieren
 * Mit Relais und DigiPoti eine parallele Vertrimmung zum Heißgassensor schalten
+* Ventilatorcontroller ansteuern
 * Außentemperatur, Luftfeuchtigkeit messen
 * Taupunkt berechnen
 * Sensorwerte per Mqtt versenden
