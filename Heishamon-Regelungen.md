@@ -54,4 +54,4 @@ alias: Warmepumpe_Comfort
 description: ""
 
 ```
-
+Quelle: https://www.photovoltaikforum.com/thread/236696-panasonic-aquarea-w%C3%A4rmepumpen-abtauen-wie-funktioniert-das/?postID=4556511#post4556511
