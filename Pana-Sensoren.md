@@ -20,7 +20,7 @@ Pindicke ist bei den xh 0,7 mm. Die halten ganz gut.
 
 
 
-### Doc
+### Diagramm
 Sensoren arbeiten mit 5V Referenzspannung
 
 <img alt="image" src="https://github.com/user-attachments/assets/b3f13887-577b-48a8-a884-2525dc6c2695" />
