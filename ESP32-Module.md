@@ -1,7 +1,9 @@
 # IDO
 Bezieht sich auf diese Hardware https://github.com/ahaspharos/openWp/wiki/Hardware
 
-## Regelung
+## Externer AT Sensor mit DigiPoti ansteuern
+
+### Regelung
 Der ESP hört auf ein MQTT Topic, über dessen Payload er einen Widerstand am Poti stellt.
 
 Wenn eine Heizkurve benutzt wird, muss diese entsprechend dem Unterschied der am Poti gestellten Temperatur und der realen Außentemperatur geändert werden.
@@ -41,7 +43,7 @@ Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird ku
 
 ```
 
-## Kennfeld Poti Schritt / AT
+### Kennfeld Poti Schritt / AT
 
 | Poti (Wiper/Schritt)  |  Außentemperatur |
 | ---                   | ---              |
@@ -56,7 +58,7 @@ Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird ku
 | 63                    |   -15            |
 
 
-## Hardware
+### Hardware
 Falsch ist es den digiPoti an 3,3v anzuschließen, er muss an den 5v pin des ESP angeschlossen werden,
 dadie Panasonic ihre NTC Fühler mit 5V beaufschlagt: siehe https://github.com/ahaspharos/openWp/wiki/Pana-Sensoren
 
@@ -64,3 +66,7 @@ dadie Panasonic ihre NTC Fühler mit 5V beaufschlagt: siehe https://github.com/a
 
 
 # ODU
+
+## Heißgas Sensor Manipulation
+
+### Regelung
