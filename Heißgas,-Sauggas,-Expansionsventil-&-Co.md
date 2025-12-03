@@ -17,10 +17,6 @@ einen sprunghaften Anstieg der ZielHGÜ von 7K auf 14K bei Hub>39K.
 #### perma Trim
 300kohm, dauerhaft.
 
-### Wissen HalbSchritte / Verdichter / Vertrimmung
-222 HS bei 62 Hz. 
-<img alt="image" src="https://github.com/user-attachments/assets/927dc388-6a0d-4c6c-98ed-8597738e83a5" />
-
 
 ### HGÜ - Heißgasüberhitzung
 
@@ -40,6 +36,10 @@ Im Ergebnis sollten +30+30-30=+30 Halbschritte übrig bleiben, obwohl keine Vert
 ```
 
 ## Expansionsventil
+
+### Wissen HalbSchritte / Verdichter / Vertrimmung
+222 HS bei 62 Hz. 
+<img alt="image" src="https://github.com/user-attachments/assets/927dc388-6a0d-4c6c-98ed-8597738e83a5" />
 
 Fritz
 ```
