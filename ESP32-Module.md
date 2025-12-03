@@ -67,6 +67,11 @@ dadie Panasonic ihre NTC Fühler mit 5V beaufschlagt: siehe https://github.com/a
 
 # ODU
 
+## Funktionen
+* Außentemperatur, Luftfeuchtigkeit messen und per Mqtt versenden
+* Taupunkt berechnen
+* Mit Relais und DigiPoti eine parallele Vertrimmung zum Heißgassensor schalten
+
 ## Heißgas Sensor Manipulation
 
 ### Regelung
