@@ -1,9 +1,17 @@
 
 ## Elektrik
 ### Stecker
-anpassbar sind JST XA mit Pinabstand 2,5mm
+anpassbar sind JST Xh mit Pinabstand 2,5mm.
+Der Stecker hat das Format B59xH50x T75 (bis zur Kante). Originalstecker passt nicht in xh-Buchse.
+Das Gehäuse muss angepasst werden
+
+Pindicke ist bei den xh 0,7 mm. Die halten ganz gut.
+
 #### Heißgas
-<img  alt="image" src="https://github.com/user-attachments/assets/85b7da99-b835-4fe3-a4df-37e38d160226" />
+<img alt="image" src="https://github.com/user-attachments/assets/a5345410-b155-442c-82da-27e3950f32d1" />
+<img alt="image" src="https://github.com/user-attachments/assets/124cb601-0485-4b70-8635-1acfd0ef4b5b" />
+<img alt="image" src="https://github.com/user-attachments/assets/b05be248-017c-4466-99ad-f7f6db91446c" />
+<img alt="image" src="https://github.com/user-attachments/assets/85b7da99-b835-4fe3-a4df-37e38d160226" />
 
 
 
