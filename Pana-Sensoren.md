@@ -12,6 +12,11 @@ Pindicke ist bei den xh 0,7 mm. Die halten ganz gut.
 <img alt="image" src="https://github.com/user-attachments/assets/124cb601-0485-4b70-8635-1acfd0ef4b5b" />
 <img alt="image" src="https://github.com/user-attachments/assets/b05be248-017c-4466-99ad-f7f6db91446c" />
 <img alt="image" src="https://github.com/user-attachments/assets/85b7da99-b835-4fe3-a4df-37e38d160226" />
+<img alt="image" src="https://github.com/user-attachments/assets/65be2ec3-b29f-4bc0-ba06-d15f996a6c28" />
+<img alt="image" src="https://github.com/user-attachments/assets/d3c43bba-d290-454a-988f-d2ec6df3df77" />
+#### Verdampfer
+<img alt="image" src="https://github.com/user-attachments/assets/ce01d1a8-97f5-410d-9a49-e7311c5fffc6" />
+
 
 
 
