@@ -41,6 +41,30 @@ Im Ergebnis sollten +30+30-30=+30 Halbschritte übrig bleiben, obwohl keine Vert
 222 HS bei 62 Hz. 
 <img alt="image" src="https://github.com/user-attachments/assets/927dc388-6a0d-4c6c-98ed-8597738e83a5" />
 
+```
+
+Messung vom 17.11. Twinbooster. Die Messung zeigt überraschenderweise, dass von den 2*30HS nur -30HS wieder zurück genommen wurden. Das, obwohl die Widerstände nacheinander weggeschaltet wurden und nicht gleichzeitig (Twinbooster+).
+
+Ich schiebe das auf falsche Darstellung wegen Netzwerkproblemen. Ich finde diese Variante eigentlich am besten, weil 
+
+a) am Ende HG wieder den Wert vom Anfang hat,
+b) man die gleiche Show nochmal abziehen kann mit am Ende wieder +30HS.
+
+```
+
+<img alt="image" src="https://github.com/user-attachments/assets/f5d567ae-1e5a-404c-adf3-0e4781d3a5eb" />
+
+```
+
+2 Twinboostermessungen gestern. Dass beim ersten Twinbooster+ keine 2*30 HS geöffnet wurden, liegt an dem hohen HG Temperaturniveau zum Zeitpunkt der Vertrimmung. 
+
+Offensichtlich ist nur der D-Anteil des Reglers. Der P-Anteil des Reglers führt dazu, dass beim zweiten Twinbooster nur -11 HS weggenommen wurden als 6 kOhm -> 15 kOhm.
+
+```
+
+<img alt="image" src="https://github.com/user-attachments/assets/59113b0e-6797-418a-a3de-6ecd6a1c7774" />
+
+
 Fritz
 ```
 Normalerweise öffnet das Expansionsventil nach dem Abtauen um genau +30 Halbschritte. 
