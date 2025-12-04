@@ -78,3 +78,8 @@ dadie Panasonic ihre NTC Fühler mit 5V beaufschlagt: siehe https://github.com/a
 ## Heißgas Sensor Manipulation
 
 ### Regelung
+
+* 1hz Abtastung Verdichter Eingang & Ausgang (Differenz = SGÜ(**S**aug**G**as**Ü**berhitzung))
+* SGÜ >6k -> Dipkiller
+* Dipkiller = DigiPoti parallel zu **H**eiß**G**as-Sensor per Relais dazuschalten und 6kohm stellen.
+* SGÜ Überwachen, wenn <=6k Dipkiller beenden.
