@@ -43,9 +43,13 @@ Im Ergebnis sollten +30+30-30=+30 Halbschritte übrig bleiben, obwohl keine Vert
 
 ```
 
-Messung vom 17.11. Twinbooster. Die Messung zeigt überraschenderweise, dass von den 2*30HS nur -30HS wieder zurück genommen wurden. Das, obwohl die Widerstände nacheinander weggeschaltet wurden und nicht gleichzeitig (Twinbooster+).
+Messung vom 17.11. Twinbooster. 
+Die Messung zeigt überraschenderweise,
+dass von den 2*30HS nur -30HS wieder zurück genommen wurden. 
+Das, obwohl die Widerstände nacheinander weggeschaltet wurden und nicht gleichzeitig (Twinbooster+).
 
-Ich schiebe das auf falsche Darstellung wegen Netzwerkproblemen. Ich finde diese Variante eigentlich am besten, weil 
+Ich schiebe das auf falsche Darstellung wegen Netzwerkproblemen. 
+Ich finde diese Variante eigentlich am besten, weil 
 
 a) am Ende HG wieder den Wert vom Anfang hat,
 b) man die gleiche Show nochmal abziehen kann mit am Ende wieder +30HS.
@@ -56,9 +60,12 @@ b) man die gleiche Show nochmal abziehen kann mit am Ende wieder +30HS.
 
 ```
 
-2 Twinboostermessungen gestern. Dass beim ersten Twinbooster+ keine 2*30 HS geöffnet wurden, liegt an dem hohen HG Temperaturniveau zum Zeitpunkt der Vertrimmung. 
+2 Twinboostermessungen gestern. 
+Dass beim ersten Twinbooster+ keine 2*30 HS geöffnet wurden, 
+liegt an dem hohen HG Temperaturniveau zum Zeitpunkt der Vertrimmung. 
 
-Offensichtlich ist nur der D-Anteil des Reglers. Der P-Anteil des Reglers führt dazu, dass beim zweiten Twinbooster nur -11 HS weggenommen wurden als 6 kOhm -> 15 kOhm.
+Offensichtlich ist nur der D-Anteil des Reglers. Der P-Anteil des Reglers führt dazu, 
+dass beim zweiten Twinbooster nur -11 HS weggenommen wurden als 6 kOhm -> 15 kOhm.
 
 ```
 
