@@ -6,10 +6,13 @@ Bezieht sich auf diese Hardware https://github.com/ahaspharos/openWp/wiki/Hardwa
 ### Regelung
 Der ESP hört auf ein MQTT Topic, über dessen Payload er einen Widerstand am Poti stellt.
 
-Wenn eine Heizkurve benutzt wird, muss diese entsprechend dem Unterschied der am Poti gestellten Temperatur und der realen Außentemperatur geändert werden.
-Die Kurve muss letztendlich nur seitlich verschoben werden.
+Das funktioniert nicht, da es ein Delay von ca 2Minuten gibt:
 
-Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird kurz gewartet und erst nach setzen des Potis die Differenz zur Außentemperatur berechnet und die Kurve per Heishamon verschoben.
+~~Wenn eine Heizkurve benutzt wird, muss diese entsprechend dem Unterschied der am Poti gestellten Temperatur und der realen Außentemperatur geändert werden.
+Die Kurve muss letztendlich nur seitlich verschoben werden.~~
+
+~~Da der neue AT-Wert evtl. ein wenig Zeit benötigt um relevant zu werden wird kurz gewartet und erst nach setzen des Potis die Differenz zur Außentemperatur berechnet und die Kurve per Heishamon verschoben.~~
+
 
 ```c#
 
