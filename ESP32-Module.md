@@ -50,6 +50,10 @@ Die Kurve muss letztendlich nur seitlich verschoben werden.~~
 
 | Poti (Wiper/Schritt)  |  Außentemperatur |
 | ---                   | ---              |
+| 11                    |   20             |
+| 12                    |   18             |
+| 13                    |   16             |
+| 14                    |   15             |
 | 20                    |   7              |
 | 21                    |   6              |
 | 22                    |   5              |
