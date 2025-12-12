@@ -54,6 +54,11 @@ Die Kurve muss letztendlich nur seitlich verschoben werden.~~
 | 12                    |   18             |
 | 13                    |   16             |
 | 14                    |   15             |
+| 15                    |   13              |
+| 16                    |   12             |
+| 17                    |   10/11          |
+| 18                    |   9              |
+| 19                    |   8              |
 | 20                    |   7              |
 | 21                    |   6              |
 | 22                    |   5              |
