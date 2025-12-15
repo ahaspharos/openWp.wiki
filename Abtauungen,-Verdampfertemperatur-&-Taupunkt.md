@@ -13,6 +13,8 @@ z.b. ATwp = -15°C , Abtauukriterium erfüllt nach 3 Minuten mindestens Outpipe 
 
 <img alt="image" src="https://github.com/user-attachments/assets/07743931-dc48-44a4-a340-6626408635d6" />
 <img alt="image" src="https://github.com/user-attachments/assets/9685d0f9-4d21-4b21-b02e-f8876c437944" />
+<img alt="image" src="https://github.com/user-attachments/assets/f8f69f8f-511a-4afc-80ef-ed5955a0098d" />
+
 
 
 
