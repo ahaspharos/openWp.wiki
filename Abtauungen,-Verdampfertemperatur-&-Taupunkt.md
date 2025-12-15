@@ -52,6 +52,7 @@ Unterschied zur Lage meines Fühlers: Outpipe hat 4 Querleitungen und die Spinne
 
 ```
 
+<img alt="image" src="https://github.com/user-attachments/assets/88627578-a641-4d09-af37-1159fd6833ea" />
 
 
 
