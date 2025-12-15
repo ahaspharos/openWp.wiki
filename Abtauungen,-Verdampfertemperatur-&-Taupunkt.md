@@ -27,6 +27,33 @@
 <img alt="image" src="https://github.com/user-attachments/assets/51b3be3b-7cff-4e6c-9b68-56316b3e2d24" />
 <img alt="image" src="https://github.com/user-attachments/assets/24f68ec9-15ce-467f-9437-945c6f76952e" />
 
+PVipsi:
+
+```
+
+Es ist durchgehend dasselbe Prinzip:
+ Vorne rein in den Verdampfer, dann 4 Schleifen hoch, 4 Schleifen hinten wieder runter, raus aus dem Verdampfer. 
+Oder direkt darunter 4 Schleifen vorne runter und hinten wieder hoch, also horizontal gespiegelt. 
+Nur die beiden unteren Schleifen, direkt vom ExV kommend, werden parallel durchlaufen, Unterste hin, Zweitunterste zurück und dann rein in die Spinne. 
+An der ersten Leitung unten von der Spinne hängt dann der Pipefühler.
+
+Also gehören immer 8 Querleitungen (4 vorne, 4 hinten) zusammen. 
+In diesen 8er Einheiten spielt sich die gesamte Verdampfung ab. 
+Wenn ich Querleitungen in 0, 1, A, B, C und D nach Wegstrecke kategorisieren würde, dann von außen von oben ab so: 
+
+D-C-B-A-A-B-C-D-D-C-B-A-A-B-C-D-D-C-B-A-A-B-C-D-D-C-B-A-A-B-C-D-D-C-B-A-A-B-C-D-A-B-C-D-1-0. 
+
+"0" und "1" sind vor der Spinne, A nach B usw. ist nach der Spinne und immer eine Querleitung mehr.
+
+Entsprechend sollte auch die Streifenvereisung streng gruppiert sein: s. Fotos zur Prüfung.
+
+Die Temperatur des Pipefühlers sollte der Temperatur von jedem der 10 anderen Verdampfereingänge entsprechen. 
+Unterschied zur Lage meines Fühlers: Outpipe hat 4 Querleitungen und die Spinne aufm Buckel.
+
+```
+
+
+
 
 
 
