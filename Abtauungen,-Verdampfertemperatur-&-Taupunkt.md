@@ -1,6 +1,6 @@
 ## Laufzeiten Verdichter/Taupunkt/Ventilator
 
-### streifige Vereisungen / Verdampfereingang Unterkühlung
+## streifige Vereisungen / Verdampfereingang Unterkühlung
 
 <img  alt="image" src="https://github.com/user-attachments/assets/262cf288-51f0-40ce-8722-538509fd32a2" />
 <img alt="image" src="https://github.com/user-attachments/assets/503d110e-ccde-42bd-a68e-2e8575f5cefd" />
