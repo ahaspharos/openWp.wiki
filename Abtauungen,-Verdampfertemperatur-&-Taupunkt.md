@@ -1,5 +1,22 @@
 ## Laufzeiten Verdichter/Taupunkt/Ventilator
 
+## Abtaukriterium
+
+PVipsi:
+
+```
+
+Formel: 0,8*ATwp-6
+z.b. ATwp = -15°C , Abtauukriterium erfüllt nach 3 Minuten mindestens Outpipe < -18°C
+
+```
+
+<img alt="image" src="https://github.com/user-attachments/assets/07743931-dc48-44a4-a340-6626408635d6" />
+<img alt="image" src="https://github.com/user-attachments/assets/9685d0f9-4d21-4b21-b02e-f8876c437944" />
+
+
+
+
 ## streifige Vereisungen / Verdampfereingang Unterkühlung
 
 <img  alt="image" src="https://github.com/user-attachments/assets/262cf288-51f0-40ce-8722-538509fd32a2" />
