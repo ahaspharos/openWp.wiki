@@ -81,6 +81,16 @@ Idee war, dass der Verdampferausgang als ABtaukriterium eigentlich besser geeign
 zusammengefasst: wenn man eva und outpipe tauscht,... klappt das wunderbar bis zu ersten echten abtauung. die abtauung wird dann zu früh abgebrochen, weil outpipe >30° anzeigt,... aber eva ist.   dabei bleibt die echte outpipe immer noch unter 0°C und der verdampfer wird nicht abgetaut. man sammelt weiter und weiter eis an.
 <img alt="image" src="https://github.com/user-attachments/assets/8d49527f-44b6-4898-a18d-05b8a57ab1cf" />
 
+## Sensorverlegung Verdampfer Eingang->Expansionsventil
+
+Idee ist den Sensor (Outside Pipe Top21) zu versetzen auf eine Positions relativ direkt hinter das Expansionsventil.
+
+Es scheinen hier keine Dips vorzukommen, was Pseudoabtauungen verhindern würde, und dennoch valide Daten für ein Abtaukriterium geliefert zu werden.
+
+<img alt="image" src="https://github.com/user-attachments/assets/950b4ee7-fcd1-4776-96e2-2a627fc4d3fe" />
+
+
+
 
 
 
