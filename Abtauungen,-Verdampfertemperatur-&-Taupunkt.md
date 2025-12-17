@@ -74,6 +74,13 @@ Unterschied zur Lage meines Fühlers: Outpipe hat 4 Querleitungen und die Spinne
 <img alt="image" src="https://github.com/user-attachments/assets/88627578-a641-4d09-af37-1159fd6833ea" />
 
 
+## Sensortausch Verdampfer Eingang<->Ausgang
+
+Idee war, dass der Verdampferausgang als ABtaukriterium eigentlich besser geeignet ist weil dort keine Temperatursenken (Dips) auftauchen.
+
+zusammengefasst: wenn man eva und outpipe tauscht,... klappt das wunderbar bis zu ersten echten abtauung. die abtauung wird dann zu früh abgebrochen, weil outpipe >30° anzeigt,... aber eva ist.   dabei bleibt die echte outpipe immer noch unter 0°C und der verdampfer wird nicht abgetaut. man sammelt weiter und weiter eis an.
+<img alt="image" src="https://github.com/user-attachments/assets/8d49527f-44b6-4898-a18d-05b8a57ab1cf" />
+
 
 
 
