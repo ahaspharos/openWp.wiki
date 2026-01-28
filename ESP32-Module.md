@@ -71,6 +71,7 @@ Die Kurve muss letztendlich nur seitlich verschoben werden.~~
 | 41                    |   -6             |
 | 48                    |   -10            |
 | 63                    |   -15            |
+| 78                    |   -18            |
 
 
 ### Hardware
