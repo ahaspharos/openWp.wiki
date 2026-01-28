@@ -63,6 +63,7 @@ Die Kurve muss letztendlich nur seitlich verschoben werden.~~
 | 21                    |   6              |
 | 22                    |   5              |
 | 23                    |   4              |
+| 24                    |   3              |
 | 25                    |   2              |
 | 29                    |   0              |
 | 34                    |   -3             |
