@@ -1,5 +1,5 @@
 ## Chip PLatine Außeneinheit RX66T
-[[text](url)](https://www.renesas.com/en/products/rx66t)
+[[Renesas RX66T](https://www.renesas.com/en/products/rx66t)](https://www.renesas.com/en/products/rx66t)
 
 
 Aus Daikin Service Manual:
