@@ -1,5 +1,18 @@
 
 ## Elektrik
+Die Sensoren stehen unter SPannung gegen PE:
+```text
+DC GND hat einen DC Offset gegen PEN und ist mit 230V/2 überlagert. Der Gleichrichter zieht den DC-ground periodisch runter.
+
+Deshalb misst du sowohl AC als auch DC, und zwar exakt gleich. DC Anteil etwa 325V/2 und AC ebenfalls 325V/2/sqrt(2)
+```
+
+```text
+152/157 DC vs. 176V AC beide
+```
+
+
+
 ### Stecker
 anpassbar sind JST Xh mit Pinabstand 2,5mm.
 Der Stecker hat das Format B59xH50x T75 (bis zur Kante). Originalstecker passt nicht in xh-Buchse.
