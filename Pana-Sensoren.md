@@ -1,6 +1,6 @@
 
 ## Elektrik
-Die Sensoren stehen unter SPannung gegen PE:
+Die Sensoren stehen unter Spannung gegen PE:
 ```text
 DC GND hat einen DC Offset gegen PEN und ist mit 230V/2 überlagert. Der Gleichrichter zieht den DC-ground periodisch runter.
 
