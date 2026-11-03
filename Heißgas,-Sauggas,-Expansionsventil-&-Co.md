@@ -8,7 +8,7 @@
 - Signal ist in weit unter 5ms stabil
 - Zeit von Spule zu Spule sind 25ms
 ```
-<img width="1386" height="1352" alt="image" src="https://github.com/user-attachments/assets/40978493-37d4-4d6f-9b73-bc6ae0f362f9" />
+<img alt="image" src="https://github.com/user-attachments/assets/40978493-37d4-4d6f-9b73-bc6ae0f362f9" />
 
 
 ## Daikin EEV Logik
