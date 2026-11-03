@@ -1,6 +1,13 @@
 ## Chip Platine Außeneinheit RX66T
 [Renesas RX66T](https://www.renesas.com/en/products/rx66t)
 
+### EEV
+```
+- Dennis sagte, die spulen werden auf GND gezogen zum aktivieren, heißt wenn Signal unten, dann spule aktiv.
+- 50 ms pro Unterteilung
+- Signal ist in weit unter 5ms stabil
+- Zeit von Spule zu Spule sind 25ms
+```
 
 ## Daikin EEV Logik
 Aus Daikin Service Manual:
