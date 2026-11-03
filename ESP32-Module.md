@@ -100,3 +100,52 @@ dadie Panasonic ihre NTC Fühler mit 5V beaufschlagt: siehe https://github.com/a
 * SGÜ >6k ? -> Dipkiller
 * Dipkiller = DigiPoti parallel zu **H**eiß**G**as-Sensor per Relais dazuschalten und 6kohm stellen.
 * SGÜ Überwachen, wenn <=6k Dipkiller beenden.
+
+## EEV Treiber
+
+```rust
+const HALF_STEP: [[bool; 4]; 8] = [
+    [true,  false, false, false], // 1000
+    [true,  true,  false, false], // 1100
+    [false, true,  false, false], // 0100
+    [false, true,  true,  false], // 0110
+    [false, false, true,  false], // 0010
+    [false, false, true,  true ], // 0011
+    [false, false, false, true ], // 0001
+    [true,  false, false, true ], // 1001
+];
+
+struct Stepper {
+    state: usize,
+}
+
+impl Stepper {
+    fn set_outputs(&self, pattern: [bool; 4]) {
+        // GPIOs setzen
+        // A,B,C,D -> ULN IN1..IN4
+    }
+
+    fn step_open(&mut self) {
+        self.state = (self.state + 1) % 8;
+        self.set_outputs(HALF_STEP[self.state]);
+    }
+
+    fn step_close(&mut self) {
+        self.state = (self.state + 7) % 8;
+        self.set_outputs(HALF_STEP[self.state]);
+    }
+
+    fn open_steps(&mut self, count: usize) {
+        for _ in 0..count {
+            self.step_open();
+
+            // Dennis hat ~25ms zwischen den Schritten gemessen
+            std::thread::sleep(std::time::Duration::from_millis(25));
+        }
+    }
+}
+
+let mut eev = Stepper { state: current_state };
+
+eev.open_steps(20);
+```
